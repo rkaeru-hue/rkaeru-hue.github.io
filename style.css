@@ -85,14 +85,14 @@ h2 {
 }
 
 .work-media {
-  aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, #efe9df, #e2d9c8);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent);
-  letter-spacing: 0.2em;
-  font-size: 0.95rem;
+  display: grid;
+  gap: 12px;
+}
+.work-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
 }
 
 .work-body h3 {
