@@ -13,10 +13,20 @@ const I18N = {
     en: "A portfolio of product design, centred on furniture.",
     it: "Un portfolio di product design, incentrato sull'arredamento."
   },
-  about_todo: {
-    ja: "（プロフィールをここに入力します）",
-    en: "(Profile to be added)",
-    it: "(Profilo da inserire)"
+  about_p1: {
+    ja: "日本を拠点に活動するデザイナー。家具を中心にプロダクトデザインに取り組んでいる。",
+    en: "Designer based in Japan, working primarily on furniture and product design.",
+    it: "Designer con base in Giappone, attivo principalmente nell'arredamento e nel product design."
+  },
+  about_p2: {
+    ja: "リサイクルコルク、国産ヒノキ、真鍮など、時間とともに表情を変える素材や、地域の技術に根ざした素材に関心を持ち、人の営みと素材のあいだにある関係をかたちにしている。",
+    en: "Drawn to materials that change expression over time — recycled cork, domestic hinoki wood, brass — and to materials rooted in regional craft, he gives form to the relationship between everyday human life and material.",
+    it: "Attratto dai materiali che cambiano espressione nel tempo — sughero riciclato, legno di hinoki giapponese, ottone — e dai materiali radicati nell'artigianato regionale, dà forma alla relazione tra la vita quotidiana e la materia."
+  },
+  about_p3: {
+    ja: "CORK CHAIR COLO で JIDA AWARD 2025 SILVER を受賞。Relief Window は Vizcom × Corkway Challenge、Axis Stool は 3weeks of Design のファイナリストに選出された。SaloneSatellite 2026（ミラノ、Booth E01）に出展したほか、3 weeks of design 2026（ホーチミン）、Osaka Design Week 2026 に参加している。",
+    en: "CORK CHAIR COLO received the JIDA AWARD 2025 SILVER. Relief Window was a finalist in the Vizcom × Corkway Challenge, and Axis Stool a finalist at 3weeks of Design. He exhibited at SaloneSatellite 2026 in Milan (Booth E01), and took part in 3 weeks of design 2026 in Ho Chi Minh City and Osaka Design Week 2026.",
+    it: "CORK CHAIR COLO ha ricevuto il JIDA AWARD 2025 SILVER. Relief Window è stato finalista al Vizcom × Corkway Challenge e Axis Stool finalista a 3weeks of Design. Ha esposto al SaloneSatellite 2026 a Milano (Stand E01) e ha partecipato a 3 weeks of design 2026 a Ho Chi Minh e alla Osaka Design Week 2026."
   },
   spec_category:   { ja: "Category", en: "Category", it: "Categoria" },
   spec_year:       { ja: "Year", en: "Year", it: "Anno" },
@@ -113,3 +123,52 @@ document.querySelectorAll(".filters button").forEach(function (b) {
     });
   });
 });
+
+// Scroll reveal
+(function () {
+  const els = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window) || !els.length) {
+    els.forEach(function (el) { el.classList.add("visible"); });
+    return;
+  }
+  const io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(function (el) { io.observe(el); });
+})();
+
+// Lightbox for detail-page galleries
+(function () {
+  const imgs = document.querySelectorAll(".gallery img");
+  if (!imgs.length) return;
+  const box = document.createElement("div");
+  box.className = "lightbox";
+  box.innerHTML = '<button type="button" class="lb-close" aria-label="Close">\u00d7</button><button type="button" class="lb-prev" aria-label="Previous">\u2039</button><img alt=""><button type="button" class="lb-next" aria-label="Next">\u203a</button>';
+  document.body.appendChild(box);
+  const view = box.querySelector("img");
+  let current = 0;
+  function show(i) {
+    current = (i + imgs.length) % imgs.length;
+    view.src = imgs[current].src;
+    view.alt = imgs[current].alt || "";
+    box.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function close() { box.classList.remove("open"); document.body.style.overflow = ""; }
+  imgs.forEach(function (img, i) {
+    img.style.cursor = "zoom-in";
+    img.addEventListener("click", function () { show(i); });
+  });
+  box.querySelector(".lb-close").addEventListener("click", close);
+  box.querySelector(".lb-prev").addEventListener("click", function (e) { e.stopPropagation(); show(current - 1); });
+  box.querySelector(".lb-next").addEventListener("click", function (e) { e.stopPropagation(); show(current + 1); });
+  box.addEventListener("click", function (e) { if (e.target === box) close(); });
+  document.addEventListener("keydown", function (e) {
+    if (!box.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") show(current - 1);
+    if (e.key === "ArrowRight") show(current + 1);
+  });
+})();
