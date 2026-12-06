@@ -359,3 +359,11 @@ footer { padding-left: var(--pad-x); padding-right: var(--pad-x); }
   padding-top: 0;
   padding-bottom: 0;
 }
+
+/* ===== Header layout: name row, then nav left / language right ===== */
+.site-header { flex-wrap: wrap; }
+.site-header .logo { flex: 1 1 100%; }
+.site-header nav { flex: 1 1 100%; justify-content: flex-start; }
+.site-header nav a:first-child { margin-left: 0; }
+.lang-switch { margin-left: auto; }
+.lang-switch button:first-child { margin-left: 0; }
