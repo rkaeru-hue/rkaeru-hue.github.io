@@ -23,9 +23,21 @@ body {
 .site-header {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
-  padding: 20px 5vw;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 14px 5vw;
   border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+}
+.site-header nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 0;
 }
 
 .logo {
@@ -143,3 +155,59 @@ footer {
   font-size: 0.85rem;
   letter-spacing: 0.1em;
 }
+
+/* Works grid (top page: visuals only) */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.filters button {
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  padding: 6px 16px;
+  cursor: pointer;
+}
+.filters button.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+
+.card { position: relative; display: block; overflow: hidden; }
+.card img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+.card:hover img { transform: scale(1.03); }
+.card-title {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 28px 16px 12px;
+  color: #fff;
+  letter-spacing: 0.14em;
+  font-size: 0.95rem;
+  background: linear-gradient(transparent, rgba(20,18,15,.55));
+}
+
+/* Detail pages */
+.detail { padding: 5vh 5vw 8vh; max-width: 1080px; margin: 0 auto; }
+.back a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+.back a:hover { color: var(--text); }
+.detail-title { font-weight: 500; letter-spacing: 0.1em; font-size: clamp(1.6rem, 4.5vw, 2.4rem); margin: 16px 0 8px; }
+.detail .concept { font-size: 1.05rem; }
+.gallery { display: grid; gap: 16px; margin: 28px 0; }
+.gallery img { width: 100%; height: auto; display: block; }
+.detail .spec { max-width: 560px; }
+.detail .desc { max-width: 720px; }
+
+/* Larger tap targets for the language switch */
+.lang-switch button { padding: 8px 14px; font-size: 0.85rem; }

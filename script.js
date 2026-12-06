@@ -1,4 +1,10 @@
 const I18N = {
+  filter_all: { ja: "すべて", en: "All", it: "Tutti" },
+  tag_object: { ja: "Object", en: "Object", it: "Oggetto" },
+  tag_cork:   { ja: "Cork", en: "Cork", it: "Sughero" },
+  tag_metal:  { ja: "Metal", en: "Metal", it: "Metallo" },
+  tag_wood:   { ja: "Wood", en: "Wood", it: "Legno" },
+  back:       { ja: "← Works に戻る", en: "← Back to Works", it: "← Torna ai Lavori" },
   nav_works:   { ja: "Works", en: "Works", it: "Lavori" },
   nav_about:   { ja: "About", en: "About", it: "Profilo" },
   nav_contact: { ja: "Contact", en: "Contact", it: "Contatti" },
@@ -93,3 +99,17 @@ document.querySelectorAll(".lang-switch button").forEach(function (b) {
   try { saved = localStorage.getItem("portfolio-lang") || "ja"; } catch (e) {}
   if (saved !== "ja") setLang(saved);
 })();
+
+// Tag filtering on the top page
+document.querySelectorAll(".filters button").forEach(function (b) {
+  b.addEventListener("click", function () {
+    const f = b.getAttribute("data-filter");
+    document.querySelectorAll(".filters button").forEach(function (x) {
+      x.classList.toggle("active", x === b);
+    });
+    document.querySelectorAll(".card").forEach(function (card) {
+      const tags = (card.getAttribute("data-tags") || "").split(" ");
+      card.style.display = (f === "all" || tags.includes(f)) ? "" : "none";
+    });
+  });
+});
