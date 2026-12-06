@@ -325,3 +325,4 @@ h2 {
 .about-body { max-width: 720px; }
 .about-name { font-size: 1.3rem; letter-spacing: 0.1em; margin: 0 0 20px; }
 .about-name span { color: var(--muted); font-size: 0.95rem; margin-left: 12px; letter-spacing: 0.14em; }
+.about-lead { font-size: 1.15rem; letter-spacing: 0.06em; margin: 0 0 18px; }

@@ -13,20 +13,25 @@ const I18N = {
     en: "A portfolio of product design, centred on furniture.",
     it: "Un portfolio di product design, incentrato sull'arredamento."
   },
+  about_lead: {
+    ja: "素材と技術を生活へつなぐデザイン",
+    en: "Designing Connections Between Materials, Technology, and Everyday Life",
+    it: "Design che collega materiali, tecnologia e vita quotidiana"
+  },
   about_p1: {
-    ja: "日本を拠点に活動するデザイナー。家具を中心にプロダクトデザインに取り組んでいる。",
-    en: "Designer based in Japan, working primarily on furniture and product design.",
-    it: "Designer con base in Giappone, attivo principalmente nell'arredamento e nel product design."
+    ja: "時代や生活の変化を観察し、その時々に必要とされるものを、素材や技術の力を通じてかたちにするプロダクトデザイナー。日本を拠点に、家具を中心としたプロダクトデザインに取り組んでいる。",
+    en: "A product designer who observes changes in the times and in everyday life, and shapes what each moment calls for through the power of materials and technology. Based in Japan, he works primarily on furniture and product design.",
+    it: "Un product designer che osserva i cambiamenti dei tempi e della vita quotidiana, dando forma a ciò che ogni momento richiede attraverso la forza dei materiali e della tecnologia. Con base in Giappone, si occupa principalmente di arredamento e product design."
   },
   about_p2: {
-    ja: "リサイクルコルク、国産ヒノキ、真鍮など、時間とともに表情を変える素材や、地域の技術に根ざした素材に関心を持ち、人の営みと素材のあいだにある関係をかたちにしている。",
-    en: "Drawn to materials that change expression over time — recycled cork, domestic hinoki wood, brass — and to materials rooted in regional craft, he gives form to the relationship between everyday human life and material.",
-    it: "Attratto dai materiali che cambiano espressione nel tempo — sughero riciclato, legno di hinoki giapponese, ottone — e dai materiali radicati nell'artigianato regionale, dà forma alla relazione tra la vita quotidiana e la materia."
+    ja: "電機メーカーで家電・産業機器の企画開発に従事しながら、伝統工芸師や中小企業、海外工房と協働し、地域に根ざした技術や文化を現代の生活に接続する活動を行っている。木材・コルク・金属などの素材を起点に、風土や加工技術の背景を読み解き、生活空間へ翻訳する作品づくりを続けている。",
+    en: "While working in the planning and development of home appliances and industrial equipment at an electronics manufacturer, he collaborates with traditional craftspeople, small and medium-sized enterprises, and overseas workshops, connecting locally rooted techniques and cultures to contemporary life. Taking materials such as wood, cork, and metal as a starting point, he reads the climate and the background of their processing techniques and translates them into living spaces.",
+    it: "Mentre lavora alla pianificazione e allo sviluppo di elettrodomestici e apparecchiature industriali presso un'azienda di elettronica, collabora con artigiani tradizionali, piccole e medie imprese e laboratori all'estero, collegando tecniche e culture radicate nel territorio alla vita contemporanea. Partendo da materiali come legno, sughero e metallo, ne interpreta il contesto climatico e le tecniche di lavorazione, traducendoli in spazi abitativi."
   },
   about_p3: {
-    ja: "CORK CHAIR COLO で JIDA AWARD 2025 SILVER を受賞。Relief Window は Vizcom × Corkway Challenge、Axis Stool は 3weeks of Design のファイナリストに選出された。SaloneSatellite 2026（ミラノ、Booth E01）に出展したほか、3 weeks of design 2026（ホーチミン）、Osaka Design Week 2026 に参加している。",
-    en: "CORK CHAIR COLO received the JIDA AWARD 2025 SILVER. Relief Window was a finalist in the Vizcom × Corkway Challenge, and Axis Stool a finalist at 3weeks of Design. He exhibited at SaloneSatellite 2026 in Milan (Booth E01), and took part in 3 weeks of design 2026 in Ho Chi Minh City and Osaka Design Week 2026.",
-    it: "CORK CHAIR COLO ha ricevuto il JIDA AWARD 2025 SILVER. Relief Window è stato finalista al Vizcom × Corkway Challenge e Axis Stool finalista a 3weeks of Design. Ha esposto al SaloneSatellite 2026 a Milano (Stand E01) e ha partecipato a 3 weeks of design 2026 a Ho Chi Minh e alla Osaka Design Week 2026."
+    ja: "グッドデザイン賞、iF Design Award、東京手仕事、東京ビジネスデザインアワード、JIDA AWARD 2025 SILVER（CORK CHAIR COLO）などを受賞。Relief Window は Vizcom × Corkway Challenge、Axis Stool は 3weeks of Design のファイナリストに選出された。SaloneSatellite 2026（ミラノ）に出展したほか、3 weeks of design 2026（ホーチミン）、Osaka Design Week 2026 に参加している。",
+    en: "His awards include the Good Design Award, the iF Design Award, Tokyo Teshigoto, the Tokyo Business Design Award, and the JIDA AWARD 2025 SILVER for CORK CHAIR COLO. Relief Window was a finalist in the Vizcom × Corkway Challenge, and Axis Stool a finalist at 3weeks of Design. He exhibited at SaloneSatellite 2026 in Milan, and took part in 3 weeks of design 2026 in Ho Chi Minh City and Osaka Design Week 2026.",
+    it: "Tra i suoi riconoscimenti figurano il Good Design Award, l'iF Design Award, Tokyo Teshigoto, il Tokyo Business Design Award e il JIDA AWARD 2025 SILVER per CORK CHAIR COLO. Relief Window è stato finalista al Vizcom × Corkway Challenge e Axis Stool finalista a 3weeks of Design. Ha esposto al SaloneSatellite 2026 a Milano e ha partecipato a 3 weeks of design 2026 a Ho Chi Minh e alla Osaka Design Week 2026."
   },
   spec_category:   { ja: "Category", en: "Category", it: "Categoria" },
   spec_year:       { ja: "Year", en: "Year", it: "Anno" },
