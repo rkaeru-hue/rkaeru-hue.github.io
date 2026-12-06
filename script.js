@@ -13,6 +13,7 @@ const I18N = {
     en: "A portfolio of product design works.",
     it: "Una raccolta di lavori di product design."
   },
+  contact_note: { ja: "お仕事のご依頼・取材のお問い合わせは、メールまたはInstagramよりご連絡ください。", en: "For commissions, collaborations and press enquiries, please get in touch by email or Instagram.", it: "Per commissioni, collaborazioni e richieste stampa, contattatemi via email o Instagram." },
   history_title: { ja: "出展・受賞歴", en: "Exhibitions & Awards", it: "Mostre e premi" },
   hist_1: { ja: "JIDA AWARD 2025 SILVER 受賞（CORK CHAIR COLO）", en: "JIDA AWARD 2025 SILVER (CORK CHAIR COLO)", it: "JIDA AWARD 2025 SILVER (CORK CHAIR COLO)" },
   hist_2: { ja: "SaloneSatellite 2026 出展（ミラノ）", en: "SaloneSatellite 2026, Milan", it: "SaloneSatellite 2026, Milano" },
