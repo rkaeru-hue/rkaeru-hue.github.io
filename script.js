@@ -9,19 +9,26 @@ const I18N = {
   nav_about:   { ja: "About", en: "About", it: "Profilo" },
   nav_contact: { ja: "Contact", en: "Contact", it: "Contatti" },
   hero_note: {
-    ja: "家具を中心としたプロダクトデザインの作品集です。",
-    en: "A portfolio of product design, centred on furniture.",
-    it: "Un portfolio di product design, incentrato sull'arredamento."
+    ja: "プロダクトデザインの作品集です。",
+    en: "A portfolio of product design works.",
+    it: "Una raccolta di lavori di product design."
   },
+  history_title: { ja: "出展・受賞歴", en: "Exhibitions & Awards", it: "Mostre e premi" },
+  hist_1: { ja: "JIDA AWARD 2025 SILVER 受賞（CORK CHAIR COLO）", en: "JIDA AWARD 2025 SILVER (CORK CHAIR COLO)", it: "JIDA AWARD 2025 SILVER (CORK CHAIR COLO)" },
+  hist_2: { ja: "SaloneSatellite 2026 出展（ミラノ）", en: "SaloneSatellite 2026, Milan", it: "SaloneSatellite 2026, Milano" },
+  hist_3: { ja: "Vizcom × Corkway Challenge ファイナリスト（Relief Window）", en: "Vizcom × Corkway Challenge Finalist (Relief Window)", it: "Finalista, Vizcom × Corkway Challenge (Relief Window)" },
+  hist_4: { ja: "3 weeks of design 2026 参加（ホーチミン）／ Axis Stool ファイナリスト", en: "3 weeks of design 2026, Ho Chi Minh City / Axis Stool Finalist", it: "3 weeks of design 2026, Ho Chi Minh / Axis Stool finalista" },
+  hist_5: { ja: "Osaka Design Week 2026 出展（OSAKA SALONE）", en: "Osaka Design Week 2026 (OSAKA SALONE)", it: "Osaka Design Week 2026 (OSAKA SALONE)" },
+  hist_note: { ja: "グッドデザイン賞、iF Design Award、東京手仕事、東京ビジネスデザインアワード などを受賞", en: "Also recipient of the Good Design Award, iF Design Award, Tokyo Teshigoto, and Tokyo Business Design Award", it: "Inoltre vincitore del Good Design Award, iF Design Award, Tokyo Teshigoto e Tokyo Business Design Award" },
   about_lead: {
     ja: "素材と技術を生活へつなぐデザイン",
     en: "Designing Connections Between Materials, Technology, and Everyday Life",
     it: "Design che collega materiali, tecnologia e vita quotidiana"
   },
   about_p1: {
-    ja: "時代や生活の変化を観察し、その時々に必要とされるものを、素材や技術の力を通じてかたちにするプロダクトデザイナー。日本を拠点に、家具を中心としたプロダクトデザインに取り組んでいる。",
-    en: "A product designer who observes changes in the times and in everyday life, and shapes what each moment calls for through the power of materials and technology. Based in Japan, he works primarily on furniture and product design.",
-    it: "Un product designer che osserva i cambiamenti dei tempi e della vita quotidiana, dando forma a ciò che ogni momento richiede attraverso la forza dei materiali e della tecnologia. Con base in Giappone, si occupa principalmente di arredamento e product design."
+    ja: "時代や生活の変化を観察し、その時々に必要とされるものを、素材や技術の力を通じてかたちにするプロダクトデザイナー。日本を拠点に、プロダクトデザインに取り組んでいる。",
+    en: "A product designer who observes changes in the times and in everyday life, and shapes what each moment calls for through the power of materials and technology. Based in Japan, he works across product design.",
+    it: "Un product designer che osserva i cambiamenti dei tempi e della vita quotidiana, dando forma a ciò che ogni momento richiede attraverso la forza dei materiali e della tecnologia. Con base in Giappone, opera in diversi ambiti del product design."
   },
   about_p2: {
     ja: "電機メーカーで家電・産業機器の企画開発に従事しながら、伝統工芸師や中小企業、海外工房と協働し、地域に根ざした技術や文化を現代の生活に接続する活動を行っている。木材・コルク・金属などの素材を起点に、風土や加工技術の背景を読み解き、生活空間へ翻訳する作品づくりを続けている。",
